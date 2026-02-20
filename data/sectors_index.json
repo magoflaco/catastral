@@ -1,0 +1,3436 @@
+{
+  "totalFeatures": 701254,
+  "totalSectors": 108,
+  "sectors": {
+    "1": {
+      "file": "sector_1.geojson",
+      "count": 4975,
+      "size": 2130629,
+      "bounds": [
+        -79.883957,
+        -2.19233,
+        -79.875127,
+        -2.182819
+      ],
+      "topUsos": [
+        {
+          "uso": "OFICINA",
+          "count": 973
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 620
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 570
+        },
+        {
+          "uso": "PARQUEO",
+          "count": 298
+        },
+        {
+          "uso": "NO TIENE USO DE EDIFICACION",
+          "count": 51
+        }
+      ]
+    },
+    "10": {
+      "file": "sector_10.geojson",
+      "count": 2383,
+      "size": 868321,
+      "bounds": [
+        -79.89874,
+        -2.19496,
+        -79.889295,
+        -2.185963
+      ],
+      "topUsos": [
+        {
+          "uso": "COMERCIAL",
+          "count": 226
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 130
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 56
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 14
+        },
+        {
+          "uso": "OFICINA",
+          "count": 11
+        }
+      ]
+    },
+    "11": {
+      "file": "sector_11.geojson",
+      "count": 1843,
+      "size": 721158,
+      "bounds": [
+        -79.898129,
+        -2.189201,
+        -79.887816,
+        -2.180913
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 264
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 172
+        },
+        {
+          "uso": "OFICINA",
+          "count": 52
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 40
+        },
+        {
+          "uso": "SALUD",
+          "count": 27
+        }
+      ]
+    },
+    "12": {
+      "file": "sector_12.geojson",
+      "count": 3201,
+      "size": 1598858,
+      "bounds": [
+        -79.909637,
+        -2.20032,
+        -79.896871,
+        -2.186535
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1754
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 381
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 311
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 70
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 16
+        }
+      ]
+    },
+    "13": {
+      "file": "sector_13.geojson",
+      "count": 2794,
+      "size": 1362269,
+      "bounds": [
+        -79.911443,
+        -2.209298,
+        -79.9012,
+        -2.198266
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1484
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 182
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 160
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 33
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 12
+        }
+      ]
+    },
+    "14": {
+      "file": "sector_14.geojson",
+      "count": 7310,
+      "size": 3654167,
+      "bounds": [
+        -79.925586,
+        -2.205779,
+        -79.908077,
+        -2.190618
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 4450
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 636
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 505
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 84
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 21
+        }
+      ]
+    },
+    "15": {
+      "file": "sector_15.geojson",
+      "count": 3939,
+      "size": 1987982,
+      "bounds": [
+        -79.918057,
+        -2.215538,
+        -79.904003,
+        -2.206488
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 3037
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 187
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 105
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 23
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 8
+        }
+      ]
+    },
+    "16": {
+      "file": "sector_16.geojson",
+      "count": 727,
+      "size": 360693,
+      "bounds": [
+        -79.91802,
+        -2.207292,
+        -79.910429,
+        -2.204893
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 515
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 13
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 7
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 3
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 3
+        }
+      ]
+    },
+    "17": {
+      "file": "sector_17.geojson",
+      "count": 612,
+      "size": 307583,
+      "bounds": [
+        -79.917706,
+        -2.209194,
+        -79.911975,
+        -2.206472
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 557
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 9
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 4
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 3
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 2
+        }
+      ]
+    },
+    "18": {
+      "file": "sector_18.geojson",
+      "count": 177,
+      "size": 88466,
+      "bounds": [
+        -79.896736,
+        -2.216137,
+        -79.891895,
+        -2.21306
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 142
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 9
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 4
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 4
+        },
+        {
+          "uso": "OFICINA",
+          "count": 1
+        }
+      ]
+    },
+    "19": {
+      "file": "sector_19.geojson",
+      "count": 707,
+      "size": 349921,
+      "bounds": [
+        -79.897464,
+        -2.218279,
+        -79.892999,
+        -2.214144
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 653
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 9
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 8
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 2
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 2
+        }
+      ]
+    },
+    "2": {
+      "file": "sector_2.geojson",
+      "count": 2132,
+      "size": 840980,
+      "bounds": [
+        -79.889506,
+        -2.19088,
+        -79.882348,
+        -2.183528
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 349
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 265
+        },
+        {
+          "uso": "PARQUEO",
+          "count": 101
+        },
+        {
+          "uso": "OFICINA",
+          "count": 86
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 29
+        }
+      ]
+    },
+    "20": {
+      "file": "sector_20.geojson",
+      "count": 390,
+      "size": 191228,
+      "bounds": [
+        -79.898255,
+        -2.220343,
+        -79.893513,
+        -2.216375
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 322
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 10
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 7
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 5
+        },
+        {
+          "uso": "COMERCIO-OFICINA-VIVIENDA",
+          "count": 1
+        }
+      ]
+    },
+    "200": {
+      "file": "sector_200.geojson",
+      "count": 9718,
+      "size": 4448540,
+      "bounds": [
+        -80.312293,
+        -2.74278,
+        -80.241243,
+        -2.667527
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 2611
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 294
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 87
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 11
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 9
+        }
+      ]
+    },
+    "21": {
+      "file": "sector_21.geojson",
+      "count": 748,
+      "size": 315432,
+      "bounds": [
+        -79.898613,
+        -2.223804,
+        -79.893026,
+        -2.218989
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 394
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 10
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 7
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 4
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 2
+        }
+      ]
+    },
+    "22": {
+      "file": "sector_22.geojson",
+      "count": 736,
+      "size": 348552,
+      "bounds": [
+        -79.910253,
+        -2.243,
+        -79.888131,
+        -2.21502
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 457
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 37
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 12
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 7
+        },
+        {
+          "uso": "OFICINA",
+          "count": 6
+        }
+      ]
+    },
+    "23": {
+      "file": "sector_23.geojson",
+      "count": 651,
+      "size": 334709,
+      "bounds": [
+        -79.890642,
+        -2.235181,
+        -79.884889,
+        -2.216802
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 404
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 51
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 31
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 20
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 4
+        }
+      ]
+    },
+    "24": {
+      "file": "sector_24.geojson",
+      "count": 972,
+      "size": 480135,
+      "bounds": [
+        -79.897145,
+        -2.23577,
+        -79.890482,
+        -2.230949
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 874
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 26
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 23
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 8
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 8
+        }
+      ]
+    },
+    "25": {
+      "file": "sector_25.geojson",
+      "count": 624,
+      "size": 278675,
+      "bounds": [
+        -79.897555,
+        -2.231898,
+        -79.890282,
+        -2.228147
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 323
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 26
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 24
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 11
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 5
+        }
+      ]
+    },
+    "26": {
+      "file": "sector_26.geojson",
+      "count": 2136,
+      "size": 842360,
+      "bounds": [
+        -79.906265,
+        -2.24606,
+        -79.891962,
+        -2.227065
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1052
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 60
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 26
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 9
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 4
+        }
+      ]
+    },
+    "27": {
+      "file": "sector_27.geojson",
+      "count": 1612,
+      "size": 748490,
+      "bounds": [
+        -79.889198,
+        -2.184642,
+        -79.873647,
+        -2.178595
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 821
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 27
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 9
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        },
+        {
+          "uso": "PUBLICO",
+          "count": 4
+        }
+      ]
+    },
+    "28": {
+      "file": "sector_28.geojson",
+      "count": 4533,
+      "size": 1341537,
+      "bounds": [
+        -79.883104,
+        -2.180151,
+        -79.86979,
+        -2.153762
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 185
+        },
+        {
+          "uso": "PUBLICO",
+          "count": 2
+        },
+        {
+          "uso": "DEPORTIVO",
+          "count": 1
+        },
+        {
+          "uso": "MILITAR",
+          "count": 1
+        },
+        {
+          "uso": "PARQUEO-COMERCIO",
+          "count": 1
+        }
+      ]
+    },
+    "29": {
+      "file": "sector_29.geojson",
+      "count": 2656,
+      "size": 1202128,
+      "bounds": [
+        -79.891939,
+        -2.179635,
+        -79.879671,
+        -2.170746
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1602
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 98
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 48
+        },
+        {
+          "uso": "OFICINA",
+          "count": 24
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 21
+        }
+      ]
+    },
+    "3": {
+      "file": "sector_3.geojson",
+      "count": 8177,
+      "size": 2607005,
+      "bounds": [
+        -79.925167,
+        -2.197202,
+        -79.878726,
+        -2.078185
+      ],
+      "topUsos": [
+        {
+          "uso": "COMERCIAL",
+          "count": 634
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 173
+        },
+        {
+          "uso": "OFICINA",
+          "count": 149
+        },
+        {
+          "uso": "PARQUEO",
+          "count": 47
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 38
+        }
+      ]
+    },
+    "30": {
+      "file": "sector_30.geojson",
+      "count": 230,
+      "size": 108587,
+      "bounds": [
+        -79.901985,
+        -2.181389,
+        -79.88742,
+        -2.17684
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 116
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 25
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 5
+        },
+        {
+          "uso": "OFICINA",
+          "count": 4
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 2
+        }
+      ]
+    },
+    "300": {
+      "file": "sector_300.geojson",
+      "count": 703,
+      "size": 274884,
+      "bounds": [
+        -80.335027,
+        -2.638687,
+        -80.301361,
+        -2.609831
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 211
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 2
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 1
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 1
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 1
+        }
+      ]
+    },
+    "3073": {
+      "file": "sector_3073.geojson",
+      "count": 1,
+      "size": 982,
+      "bounds": [
+        -79.891995,
+        -2.164127,
+        -79.891568,
+        -2.163429
+      ],
+      "topUsos": []
+    },
+    "31": {
+      "file": "sector_31.geojson",
+      "count": 435,
+      "size": 205321,
+      "bounds": [
+        -79.895739,
+        -2.181296,
+        -79.891866,
+        -2.169163
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 264
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 38
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 16
+        },
+        {
+          "uso": "OFICINA",
+          "count": 11
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 6
+        }
+      ]
+    },
+    "32": {
+      "file": "sector_32.geojson",
+      "count": 1092,
+      "size": 460631,
+      "bounds": [
+        -79.903368,
+        -2.185458,
+        -79.892595,
+        -2.162688
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 102
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 12
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 5
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        },
+        {
+          "uso": "OFICINA",
+          "count": 2
+        }
+      ]
+    },
+    "33": {
+      "file": "sector_33.geojson",
+      "count": 13224,
+      "size": 4705510,
+      "bounds": [
+        -79.943262,
+        -2.180124,
+        -79.893237,
+        -2.15101
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1462
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 265
+        },
+        {
+          "uso": "PARQUEO",
+          "count": 235
+        },
+        {
+          "uso": "OFICINA",
+          "count": 172
+        },
+        {
+          "uso": "ALOJAMIENTO",
+          "count": 139
+        }
+      ]
+    },
+    "34": {
+      "file": "sector_34.geojson",
+      "count": 1210,
+      "size": 510464,
+      "bounds": [
+        -79.908149,
+        -2.165091,
+        -79.902053,
+        -2.154146
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 625
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 15
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 10
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 7
+        },
+        {
+          "uso": "OFICINA",
+          "count": 5
+        }
+      ]
+    },
+    "35": {
+      "file": "sector_35.geojson",
+      "count": 4699,
+      "size": 1907512,
+      "bounds": [
+        -79.919544,
+        -2.177905,
+        -79.901353,
+        -2.159408
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1629
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 269
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 89
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 77
+        },
+        {
+          "uso": "OFICINA",
+          "count": 55
+        }
+      ]
+    },
+    "35151": {
+      "file": "sector_35151.geojson",
+      "count": 1,
+      "size": 447,
+      "bounds": [
+        -79.912958,
+        -2.16214,
+        -79.912783,
+        -2.161987
+      ],
+      "topUsos": []
+    },
+    "36": {
+      "file": "sector_36.geojson",
+      "count": 780,
+      "size": 359222,
+      "bounds": [
+        -79.922067,
+        -2.169393,
+        -79.909476,
+        -2.161503
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 455
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 28
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 11
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 10
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 8
+        }
+      ]
+    },
+    "37": {
+      "file": "sector_37.geojson",
+      "count": 3004,
+      "size": 1118970,
+      "bounds": [
+        -79.946745,
+        -2.175814,
+        -79.927695,
+        -2.159906
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1065
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 16
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 6
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 5
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 2
+        }
+      ]
+    },
+    "38": {
+      "file": "sector_38.geojson",
+      "count": 632,
+      "size": 323792,
+      "bounds": [
+        -79.925945,
+        -2.172394,
+        -79.919802,
+        -2.167134
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 520
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 9
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 3
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 2
+        },
+        {
+          "uso": "OFICINA",
+          "count": 2
+        }
+      ]
+    },
+    "39": {
+      "file": "sector_39.geojson",
+      "count": 936,
+      "size": 382999,
+      "bounds": [
+        -79.927961,
+        -2.188521,
+        -79.898799,
+        -2.158799
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 97
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 34
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 10
+        },
+        {
+          "uso": "OFICINA",
+          "count": 5
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 3
+        }
+      ]
+    },
+    "4": {
+      "file": "sector_4.geojson",
+      "count": 4894,
+      "size": 1624386,
+      "bounds": [
+        -79.921034,
+        -2.233259,
+        -79.880225,
+        -2.1958
+      ],
+      "topUsos": [
+        {
+          "uso": "COMERCIAL",
+          "count": 511
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 267
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 85
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 58
+        },
+        {
+          "uso": "OFICINA",
+          "count": 17
+        }
+      ]
+    },
+    "40": {
+      "file": "sector_40.geojson",
+      "count": 1207,
+      "size": 560963,
+      "bounds": [
+        -79.910125,
+        -2.189022,
+        -79.898933,
+        -2.182601
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 716
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 16
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 13
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 6
+        },
+        {
+          "uso": "OFICINA",
+          "count": 4
+        }
+      ]
+    },
+    "400": {
+      "file": "sector_400.geojson",
+      "count": 818,
+      "size": 350768,
+      "bounds": [
+        -80.37219,
+        -2.416566,
+        -80.270214,
+        -2.334271
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 261
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 7
+        },
+        {
+          "uso": "PUBLICO",
+          "count": 3
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 2
+        },
+        {
+          "uso": "SALUD - VIVIENDA",
+          "count": 1
+        }
+      ]
+    },
+    "41": {
+      "file": "sector_41.geojson",
+      "count": 822,
+      "size": 426615,
+      "bounds": [
+        -79.919132,
+        -2.192007,
+        -79.907533,
+        -2.189591
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 706
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 36
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 10
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 3
+        }
+      ]
+    },
+    "42": {
+      "file": "sector_42.geojson",
+      "count": 44294,
+      "size": 22128971,
+      "bounds": [
+        -79.948578,
+        -2.235612,
+        -79.915222,
+        -2.187841
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 32954
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 1353
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 613
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 234
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 98
+        }
+      ]
+    },
+    "43": {
+      "file": "sector_43.geojson",
+      "count": 4799,
+      "size": 2408715,
+      "bounds": [
+        -79.917453,
+        -2.225703,
+        -79.905994,
+        -2.213626
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 3430
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 118
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 72
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 19
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 11
+        }
+      ]
+    },
+    "44": {
+      "file": "sector_44.geojson",
+      "count": 2475,
+      "size": 1516448,
+      "bounds": [
+        -79.92246,
+        -2.212545,
+        -79.912237,
+        -2.206479
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1829
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 112
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 21
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 8
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 3
+        }
+      ]
+    },
+    "45": {
+      "file": "sector_45.geojson",
+      "count": 14669,
+      "size": 6499154,
+      "bounds": [
+        -79.907798,
+        -2.257383,
+        -79.881152,
+        -2.220968
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 8572
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 310
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 99
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 74
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 15
+        }
+      ]
+    },
+    "46": {
+      "file": "sector_46.geojson",
+      "count": 224,
+      "size": 114055,
+      "bounds": [
+        -79.897822,
+        -2.228487,
+        -79.894183,
+        -2.22616
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 200
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 9
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 7
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        },
+        {
+          "uso": "OFICINA-VIVIENDA",
+          "count": 1
+        }
+      ]
+    },
+    "47": {
+      "file": "sector_47.geojson",
+      "count": 29,
+      "size": 14567,
+      "bounds": [
+        -79.890915,
+        -2.226285,
+        -79.889634,
+        -2.224566
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 12
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 3
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 1
+        }
+      ]
+    },
+    "48": {
+      "file": "sector_48.geojson",
+      "count": 63742,
+      "size": 29670900,
+      "bounds": [
+        -80.30602,
+        -2.715016,
+        -79.893143,
+        -1.99943
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 19727
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 347
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 189
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 175
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 87
+        }
+      ]
+    },
+    "49": {
+      "file": "sector_49.geojson",
+      "count": 3852,
+      "size": 2082205,
+      "bounds": [
+        -80.009162,
+        -2.146526,
+        -79.938113,
+        -1.962943
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 820
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 21
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 7
+        },
+        {
+          "uso": "ALMACENAMIENTO",
+          "count": 3
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 3
+        }
+      ]
+    },
+    "5": {
+      "file": "sector_5.geojson",
+      "count": 1290,
+      "size": 540117,
+      "bounds": [
+        -79.893064,
+        -2.203532,
+        -79.887739,
+        -2.195144
+      ],
+      "topUsos": [
+        {
+          "uso": "COMERCIAL",
+          "count": 264
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 242
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 79
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 37
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 9
+        }
+      ]
+    },
+    "50": {
+      "file": "sector_50.geojson",
+      "count": 1953,
+      "size": 912830,
+      "bounds": [
+        -79.906296,
+        -2.235722,
+        -79.89707,
+        -2.229751
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1485
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 77
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 17
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 8
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 4
+        }
+      ]
+    },
+    "500": {
+      "file": "sector_500.geojson",
+      "count": 906,
+      "size": 436380,
+      "bounds": [
+        -79.915789,
+        -2.742767,
+        -79.904752,
+        -2.73348
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 545
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 23
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 10
+        },
+        {
+          "uso": "PUBLICO",
+          "count": 4
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 4
+        }
+      ]
+    },
+    "51": {
+      "file": "sector_51.geojson",
+      "count": 2876,
+      "size": 1355222,
+      "bounds": [
+        -79.94088,
+        -2.163214,
+        -79.920424,
+        -2.152102
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1521
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 175
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 96
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 80
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 15
+        }
+      ]
+    },
+    "52": {
+      "file": "sector_52.geojson",
+      "count": 2759,
+      "size": 1056938,
+      "bounds": [
+        -79.948369,
+        -2.167474,
+        -79.936663,
+        -2.15796
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 881
+        },
+        {
+          "uso": "NO TIENE USO DE EDIFICACION",
+          "count": 18
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 8
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 4
+        },
+        {
+          "uso": "PUBLICO",
+          "count": 1
+        }
+      ]
+    },
+    "53": {
+      "file": "sector_53.geojson",
+      "count": 235,
+      "size": 140641,
+      "bounds": [
+        -79.934224,
+        -2.144448,
+        -79.923032,
+        -2.140197
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 100
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 39
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 22
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 4
+        },
+        {
+          "uso": "BODEGA",
+          "count": 2
+        }
+      ]
+    },
+    "54": {
+      "file": "sector_54.geojson",
+      "count": 427,
+      "size": 209723,
+      "bounds": [
+        -79.940074,
+        -2.13759,
+        -79.93364,
+        -2.132025
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 261
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 36
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 26
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 5
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 3
+        }
+      ]
+    },
+    "55": {
+      "file": "sector_55.geojson",
+      "count": 146,
+      "size": 72269,
+      "bounds": [
+        -79.931939,
+        -2.127852,
+        -79.928732,
+        -2.124932
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 67
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 31
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 16
+        },
+        {
+          "uso": "OFICINA",
+          "count": 5
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 1
+        }
+      ]
+    },
+    "559": {
+      "file": "sector_559.geojson",
+      "count": 1,
+      "size": 501,
+      "bounds": [
+        -79.898922,
+        -2.080423,
+        -79.898657,
+        -2.080281
+      ],
+      "topUsos": []
+    },
+    "56": {
+      "file": "sector_56.geojson",
+      "count": 6675,
+      "size": 3206869,
+      "bounds": [
+        -79.949294,
+        -2.134567,
+        -79.931143,
+        -2.122031
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 5024
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 257
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 91
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 80
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 12
+        }
+      ]
+    },
+    "57": {
+      "file": "sector_57.geojson",
+      "count": 28085,
+      "size": 12613822,
+      "bounds": [
+        -79.938232,
+        -2.109189,
+        -79.892915,
+        -2.076644
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 9917
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 120
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 70
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 52
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 21
+        }
+      ]
+    },
+    "58": {
+      "file": "sector_58.geojson",
+      "count": 68613,
+      "size": 31595897,
+      "bounds": [
+        -80.022777,
+        -2.240297,
+        -79.916856,
+        -2.082239
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 31422
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 310
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 248
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 131
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 90
+        }
+      ]
+    },
+    "59": {
+      "file": "sector_59.geojson",
+      "count": 28194,
+      "size": 13893848,
+      "bounds": [
+        -79.973583,
+        -2.104599,
+        -79.883866,
+        -2.057446
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 19619
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 1373
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 303
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 112
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 12
+        }
+      ]
+    },
+    "6": {
+      "file": "sector_6.geojson",
+      "count": 5645,
+      "size": 1944387,
+      "bounds": [
+        -79.960773,
+        -2.211259,
+        -79.883527,
+        -2.087747
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 722
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 455
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 122
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 50
+        },
+        {
+          "uso": "OFICINA",
+          "count": 37
+        }
+      ]
+    },
+    "60": {
+      "file": "sector_60.geojson",
+      "count": 36276,
+      "size": 17649961,
+      "bounds": [
+        -79.948557,
+        -2.240026,
+        -79.878197,
+        -2.094888
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 26256
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 601
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 313
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 290
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 59
+        }
+      ]
+    },
+    "600": {
+      "file": "sector_600.geojson",
+      "count": 2035,
+      "size": 860317,
+      "bounds": [
+        -79.802753,
+        -3.003819,
+        -79.783239,
+        -2.989255
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 188
+        },
+        {
+          "uso": "PUBLICO",
+          "count": 2
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 2
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 1
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 1
+        }
+      ]
+    },
+    "61": {
+      "file": "sector_61.geojson",
+      "count": 6431,
+      "size": 3023629,
+      "bounds": [
+        -79.952495,
+        -2.199889,
+        -79.913738,
+        -2.162353
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1963
+        },
+        {
+          "uso": "PARQUEO",
+          "count": 163
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 63
+        },
+        {
+          "uso": "OFICINA",
+          "count": 38
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 16
+        }
+      ]
+    },
+    "62": {
+      "file": "sector_62.geojson",
+      "count": 771,
+      "size": 334509,
+      "bounds": [
+        -79.890551,
+        -2.171,
+        -79.882811,
+        -2.16652
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 317
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 20
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 5
+        },
+        {
+          "uso": "OFICINA",
+          "count": 3
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 2
+        }
+      ]
+    },
+    "620": {
+      "file": "sector_620.geojson",
+      "count": 1,
+      "size": 503,
+      "bounds": [
+        -79.919163,
+        -2.124061,
+        -79.919043,
+        -2.123874
+      ],
+      "topUsos": []
+    },
+    "63": {
+      "file": "sector_63.geojson",
+      "count": 160,
+      "size": 72002,
+      "bounds": [
+        -79.918798,
+        -2.163479,
+        -79.888124,
+        -2.145474
+      ],
+      "topUsos": [
+        {
+          "uso": "COMERCIAL",
+          "count": 49
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 21
+        },
+        {
+          "uso": "OFICINA",
+          "count": 8
+        },
+        {
+          "uso": "ALMACENAMIENTO",
+          "count": 5
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 4
+        }
+      ]
+    },
+    "64": {
+      "file": "sector_64.geojson",
+      "count": 3076,
+      "size": 1010527,
+      "bounds": [
+        -79.89186,
+        -2.171045,
+        -79.87599,
+        -2.137542
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 400
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 72
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 17
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 16
+        },
+        {
+          "uso": "OFICINA",
+          "count": 13
+        }
+      ]
+    },
+    "65": {
+      "file": "sector_65.geojson",
+      "count": 1892,
+      "size": 594340,
+      "bounds": [
+        -79.894657,
+        -2.155804,
+        -79.886267,
+        -2.151045
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 230
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 32
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 17
+        },
+        {
+          "uso": "OFICINA",
+          "count": 12
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 11
+        }
+      ]
+    },
+    "66": {
+      "file": "sector_66.geojson",
+      "count": 6315,
+      "size": 2214022,
+      "bounds": [
+        -79.930306,
+        -2.169258,
+        -79.890759,
+        -2.128947
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1207
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 110
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 30
+        },
+        {
+          "uso": "ALMACENAMIENTO",
+          "count": 10
+        },
+        {
+          "uso": "OFICINA",
+          "count": 9
+        }
+      ]
+    },
+    "67": {
+      "file": "sector_67.geojson",
+      "count": 412,
+      "size": 154187,
+      "bounds": [
+        -79.898114,
+        -2.171184,
+        -79.894655,
+        -2.168004
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 106
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 25
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 9
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 6
+        },
+        {
+          "uso": "OFICINA-VIVIENDA",
+          "count": 3
+        }
+      ]
+    },
+    "68": {
+      "file": "sector_68.geojson",
+      "count": 67,
+      "size": 42764,
+      "bounds": [
+        -79.927298,
+        -2.169893,
+        -79.921612,
+        -2.1659
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 18
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 5
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 2
+        },
+        {
+          "uso": "OFICINA",
+          "count": 1
+        },
+        {
+          "uso": "ALMACENAMIENTO",
+          "count": 1
+        }
+      ]
+    },
+    "69": {
+      "file": "sector_69.geojson",
+      "count": 129,
+      "size": 66425,
+      "bounds": [
+        -79.930057,
+        -2.143075,
+        -79.925356,
+        -2.140821
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 65
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 16
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 10
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 3
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 3
+        }
+      ]
+    },
+    "7": {
+      "file": "sector_7.geojson",
+      "count": 1908,
+      "size": 781027,
+      "bounds": [
+        -79.999412,
+        -2.217745,
+        -79.884916,
+        -2.120524
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 581
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 246
+        },
+        {
+          "uso": "OFICINA",
+          "count": 44
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 35
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 23
+        }
+      ]
+    },
+    "70": {
+      "file": "sector_70.geojson",
+      "count": 40,
+      "size": 18919,
+      "bounds": [
+        -79.934117,
+        -2.141917,
+        -79.931282,
+        -2.140154
+      ],
+      "topUsos": [
+        {
+          "uso": "INDUSTRIAL",
+          "count": 6
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 4
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 3
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 1
+        },
+        {
+          "uso": "OFICINA - COMERCIO",
+          "count": 1
+        }
+      ]
+    },
+    "71": {
+      "file": "sector_71.geojson",
+      "count": 130,
+      "size": 54855,
+      "bounds": [
+        -79.933999,
+        -2.139949,
+        -79.928221,
+        -2.130692
+      ],
+      "topUsos": [
+        {
+          "uso": "INDUSTRIAL",
+          "count": 20
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 14
+        },
+        {
+          "uso": "RESIDENCIAL",
+          "count": 11
+        },
+        {
+          "uso": "ALMACENAMIENTO",
+          "count": 3
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 1
+        }
+      ]
+    },
+    "73": {
+      "file": "sector_73.geojson",
+      "count": 626,
+      "size": 308684,
+      "bounds": [
+        -79.940031,
+        -2.156771,
+        -79.931665,
+        -2.150841
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 470
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 24
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 11
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 3
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 2
+        }
+      ]
+    },
+    "74": {
+      "file": "sector_74.geojson",
+      "count": 1065,
+      "size": 500449,
+      "bounds": [
+        -79.942084,
+        -2.143584,
+        -79.934483,
+        -2.138107
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 567
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 37
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 30
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 13
+        },
+        {
+          "uso": "PARQUE",
+          "count": 1
+        }
+      ]
+    },
+    "75": {
+      "file": "sector_75.geojson",
+      "count": 157,
+      "size": 79601,
+      "bounds": [
+        -79.936919,
+        -2.141899,
+        -79.934259,
+        -2.13969
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 111
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 4
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 3
+        },
+        {
+          "uso": "PARQUE",
+          "count": 1
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 1
+        }
+      ]
+    },
+    "76": {
+      "file": "sector_76.geojson",
+      "count": 7242,
+      "size": 2978328,
+      "bounds": [
+        -79.941806,
+        -2.162049,
+        -79.904888,
+        -2.136777
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 2448
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 128
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 97
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 34
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 13
+        }
+      ]
+    },
+    "77": {
+      "file": "sector_77.geojson",
+      "count": 87,
+      "size": 37887,
+      "bounds": [
+        -79.939176,
+        -2.132454,
+        -79.933146,
+        -2.129584
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 13
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 8
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 6
+        },
+        {
+          "uso": "INDUSTRIA (DEPOSITO PROCESAMIENT0)",
+          "count": 1
+        },
+        {
+          "uso": "ALMACENAMIENTO",
+          "count": 1
+        }
+      ]
+    },
+    "78": {
+      "file": "sector_78.geojson",
+      "count": 10843,
+      "size": 3515569,
+      "bounds": [
+        -79.92769,
+        -2.188572,
+        -79.905536,
+        -2.176739
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1252
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 32
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 14
+        },
+        {
+          "uso": "OFICINA",
+          "count": 7
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 4
+        }
+      ]
+    },
+    "79": {
+      "file": "sector_79.geojson",
+      "count": 347,
+      "size": 165808,
+      "bounds": [
+        -79.9121,
+        -2.250504,
+        -79.890439,
+        -2.222943
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 151
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 6
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 3
+        },
+        {
+          "uso": "OFICINA-VIVIENDA",
+          "count": 2
+        }
+      ]
+    },
+    "8": {
+      "file": "sector_8.geojson",
+      "count": 7366,
+      "size": 3389564,
+      "bounds": [
+        -79.907177,
+        -2.22293,
+        -79.893383,
+        -2.200506
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 2273
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 321
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 211
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 46
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 20
+        }
+      ]
+    },
+    "80": {
+      "file": "sector_80.geojson",
+      "count": 917,
+      "size": 440415,
+      "bounds": [
+        -79.905774,
+        -2.2414,
+        -79.896181,
+        -2.235684
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 590
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 45
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 29
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 12
+        },
+        {
+          "uso": "TALLER MECANICO",
+          "count": 3
+        }
+      ]
+    },
+    "81": {
+      "file": "sector_81.geojson",
+      "count": 253,
+      "size": 121786,
+      "bounds": [
+        -79.908738,
+        -2.260066,
+        -79.894966,
+        -2.224855
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 83
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 11
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 3
+        },
+        {
+          "uso": "ALMACENAMIENTO",
+          "count": 1
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 1
+        }
+      ]
+    },
+    "82": {
+      "file": "sector_82.geojson",
+      "count": 999,
+      "size": 480226,
+      "bounds": [
+        -79.901654,
+        -2.263684,
+        -79.895959,
+        -2.235831
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 814
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 31
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 28
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 4
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        }
+      ]
+    },
+    "84": {
+      "file": "sector_84.geojson",
+      "count": 1384,
+      "size": 655969,
+      "bounds": [
+        -79.894555,
+        -2.263674,
+        -79.885812,
+        -2.257731
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 913
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 43
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 26
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 7
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 6
+        }
+      ]
+    },
+    "85": {
+      "file": "sector_85.geojson",
+      "count": 530,
+      "size": 248268,
+      "bounds": [
+        -79.892752,
+        -2.247197,
+        -79.878923,
+        -2.235176
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 312
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 10
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 6
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 5
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 1
+        }
+      ]
+    },
+    "86": {
+      "file": "sector_86.geojson",
+      "count": 19324,
+      "size": 9368946,
+      "bounds": [
+        -79.938195,
+        -2.278323,
+        -79.911158,
+        -2.225941
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 14684
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 325
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 128
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 71
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 30
+        }
+      ]
+    },
+    "87": {
+      "file": "sector_87.geojson",
+      "count": 176,
+      "size": 89741,
+      "bounds": [
+        -79.897887,
+        -2.24654,
+        -79.895558,
+        -2.243962
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 145
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 14
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 11
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        },
+        {
+          "uso": "RELIGIOSO",
+          "count": 1
+        }
+      ]
+    },
+    "88": {
+      "file": "sector_88.geojson",
+      "count": 2652,
+      "size": 958137,
+      "bounds": [
+        -79.912674,
+        -2.16722,
+        -79.902062,
+        -2.154732
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 433
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 5
+        },
+        {
+          "uso": "OFICINA",
+          "count": 2
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 2
+        },
+        {
+          "uso": "PUBLICO",
+          "count": 1
+        }
+      ]
+    },
+    "89": {
+      "file": "sector_89.geojson",
+      "count": 222,
+      "size": 112897,
+      "bounds": [
+        -79.933357,
+        -2.113507,
+        -79.929442,
+        -2.106548
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 190
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 14
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 2
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 2
+        },
+        {
+          "uso": "GALPON LIVIANO",
+          "count": 2
+        }
+      ]
+    },
+    "9": {
+      "file": "sector_9.geojson",
+      "count": 1948,
+      "size": 859575,
+      "bounds": [
+        -79.900985,
+        -2.281984,
+        -79.884792,
+        -2.193394
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 418
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 239
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 115
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 42
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 6
+        }
+      ]
+    },
+    "90": {
+      "file": "sector_90.geojson",
+      "count": 44533,
+      "size": 20382411,
+      "bounds": [
+        -80.003535,
+        -2.190062,
+        -79.87921,
+        -2.088745
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 27658
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 744
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 712
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 512
+        },
+        {
+          "uso": "PARQUEO",
+          "count": 145
+        }
+      ]
+    },
+    "91": {
+      "file": "sector_91.geojson",
+      "count": 63169,
+      "size": 30743874,
+      "bounds": [
+        -79.914902,
+        -2.286445,
+        -79.866548,
+        -2.220882
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 48802
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 1585
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 554
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 358
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 124
+        }
+      ]
+    },
+    "92": {
+      "file": "sector_92.geojson",
+      "count": 512,
+      "size": 235205,
+      "bounds": [
+        -79.897406,
+        -2.161312,
+        -79.892387,
+        -2.154502
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 106
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 57
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 20
+        },
+        {
+          "uso": "OFICINA",
+          "count": 12
+        },
+        {
+          "uso": "OFICINA-VIVIENDA",
+          "count": 10
+        }
+      ]
+    },
+    "93": {
+      "file": "sector_93.geojson",
+      "count": 3170,
+      "size": 1420245,
+      "bounds": [
+        -80.261832,
+        -2.429966,
+        -79.917945,
+        -2.141187
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1437
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 70
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 54
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 22
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 5
+        }
+      ]
+    },
+    "94": {
+      "file": "sector_94.geojson",
+      "count": 596,
+      "size": 239971,
+      "bounds": [
+        -79.920257,
+        -2.155623,
+        -79.893117,
+        -2.147583
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 289
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 16
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 7
+        },
+        {
+          "uso": "OFICINA",
+          "count": 5
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 4
+        }
+      ]
+    },
+    "95": {
+      "file": "sector_95.geojson",
+      "count": 7878,
+      "size": 4080272,
+      "bounds": [
+        -79.933335,
+        -2.156102,
+        -79.909691,
+        -2.143009
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 6286
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 36
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 21
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 17
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 14
+        }
+      ]
+    },
+    "96": {
+      "file": "sector_96.geojson",
+      "count": 34669,
+      "size": 16480296,
+      "bounds": [
+        -80.214531,
+        -2.395645,
+        -79.905454,
+        -2.089514
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 5669
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 42
+        },
+        {
+          "uso": "INDUSTRIAL",
+          "count": 24
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 19
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 12
+        }
+      ]
+    },
+    "97": {
+      "file": "sector_97.geojson",
+      "count": 45929,
+      "size": 22226727,
+      "bounds": [
+        -80.018252,
+        -2.234,
+        -79.944643,
+        -2.109306
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 25439
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 134
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 106
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 72
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 24
+        }
+      ]
+    },
+    "98": {
+      "file": "sector_98.geojson",
+      "count": 1212,
+      "size": 457138,
+      "bounds": [
+        -79.920359,
+        -2.13653,
+        -79.907816,
+        -2.130073
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 359
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 14
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 10
+        },
+        {
+          "uso": "EDUCACION",
+          "count": 4
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 4
+        }
+      ]
+    },
+    "99": {
+      "file": "sector_99.geojson",
+      "count": 3131,
+      "size": 1401140,
+      "bounds": [
+        -79.898293,
+        -2.151268,
+        -79.882999,
+        -2.139299
+      ],
+      "topUsos": [
+        {
+          "uso": "RESIDENCIAL",
+          "count": 1504
+        },
+        {
+          "uso": "COMERCIAL",
+          "count": 153
+        },
+        {
+          "uso": "VIVIENDA - COMERCIO",
+          "count": 66
+        },
+        {
+          "uso": "RESIDENCIAL/COMERCIO",
+          "count": 45
+        },
+        {
+          "uso": "OFICINA",
+          "count": 22
+        }
+      ]
+    },
+    "Area = 115.78 m2": {
+      "file": "sector_Area = 115.78 m2.geojson",
+      "count": 1,
+      "size": 449,
+      "bounds": [
+        -79.924987,
+        -2.247634,
+        -79.924911,
+        -2.24746
+      ],
+      "topUsos": []
+    },
+    "sin_sector": {
+      "file": "sector_sin_sector.geojson",
+      "count": 343,
+      "size": 141727,
+      "bounds": [
+        -80.069751,
+        -2.230757,
+        -79.918654,
+        -2.221954
+      ],
+      "topUsos": []
+    }
+  }
+}

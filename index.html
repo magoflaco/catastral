@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Catastral GYE — Predios Urbanos de Guayaquil</title>
+    <meta name="description"
+        content="Visor interactivo del catastro urbano de Guayaquil. Explora 701,254 predios urbanos con herramientas profesionales de GIS.">
+
+    <link rel="stylesheet" href="https://js.arcgis.com/4.29/esri/themes/dark/main.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>">
+</head>
+
+<body>
+    <div id="app-container">
+        <!-- SIDEBAR -->
+        <aside id="sidebar">
+            <button id="sidebar-toggle" title="Toggle Sidebar">☰</button>
+
+            <div class="sidebar-header">
+                <div class="logo">🏙️</div>
+                <div>
+                    <h1>Catastro GYE</h1>
+                    <div class="subtitle">Predios Urbanos — Guayaquil</div>
+                </div>
+            </div>
+
+            <div class="sidebar-content">
+                <!-- FEATURE INFO (shown when a parcel is selected) -->
+                <div id="feature-info-container"></div>
+
+                <!-- STATS -->
+                <div class="panel open" id="panel-stats">
+                    <div class="panel-header" onclick="togglePanel('panel-stats')">
+                        <span class="icon">📊</span>
+                        <h3>Estadísticas</h3>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="stats-bar">
+                            <div class="stat-item">
+                                <span class="stat-value" id="stat-total">—</span>
+                                <span class="stat-label">Predios</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="stat-sectors">—</span>
+                                <span class="stat-label">Sectores</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="stat-loaded">0</span>
+                                <span class="stat-label">Cargados</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="stat-visible">0</span>
+                                <span class="stat-label">Visibles</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEARCH BY CODE -->
+                <div class="panel open" id="panel-search">
+                    <div class="panel-header" onclick="togglePanel('panel-search')">
+                        <span class="icon">🔍</span>
+                        <h3>Buscar Predio</h3>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="search-group">
+                            <span class="search-icon">📋</span>
+                            <input type="text" id="search-code" placeholder="Código catastral (ej: 91-3449-3-0-0-0)">
+                            <button class="search-btn" onclick="searchByCode()" title="Buscar">→</button>
+                        </div>
+                        <div class="search-group">
+                            <span class="search-icon">🏠</span>
+                            <input type="text" id="search-address" placeholder="Buscar por calle o dirección...">
+                            <button class="search-btn" onclick="searchByAddress()" title="Buscar">→</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COORDINATES -->
+                <div class="panel" id="panel-coords">
+                    <div class="panel-header" onclick="togglePanel('panel-coords')">
+                        <span class="icon">📍</span>
+                        <h3>Ir a Coordenadas</h3>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="coord-row">
+                            <div style="flex:1">
+                                <label>Latitud</label>
+                                <input type="number" id="coord-lat" placeholder="-2.1894" step="0.0001">
+                            </div>
+                            <div style="flex:1">
+                                <label>Longitud</label>
+                                <input type="number" id="coord-lon" placeholder="-79.8891" step="0.0001">
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-block btn-sm" onclick="goToCoordinates()">
+                            📍 Ir a Coordenadas
+                        </button>
+                    </div>
+                </div>
+
+                <!-- SECTORS LIST -->
+                <div class="panel open" id="panel-sectors">
+                    <div class="panel-header" onclick="togglePanel('panel-sectors')">
+                        <span class="icon">🗂️</span>
+                        <h3>Sectores</h3>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="sector-filter">
+                            <input type="text" id="sector-filter-input" placeholder="Filtrar sectores..."
+                                oninput="filterSectors()">
+                        </div>
+                        <div class="sector-list" id="sector-list"></div>
+                    </div>
+                </div>
+
+                <!-- LEGEND -->
+                <div class="panel" id="panel-legend">
+                    <div class="panel-header" onclick="togglePanel('panel-legend')">
+                        <span class="icon">🎨</span>
+                        <h3>Leyenda — Uso de Edificio</h3>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="legend-grid" id="legend-grid"></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAP -->
+        <main id="map-area">
+            <!-- TOP BAR -->
+            <div id="top-bar">
+                <div class="top-search">
+                    <span class="ts-icon">🔎</span>
+                    <input type="text" id="geocode-input" placeholder="Buscar lugar, dirección o coordenadas..."
+                        autocomplete="off">
+                    <div class="search-results" id="geocode-results"></div>
+                </div>
+
+                <div class="toolbar">
+                    <button class="tool-btn" id="btn-basemap" title="Mapas Base"
+                        onclick="toggleBasemapPanel()">🗺️</button>
+                    <div class="tool-sep"></div>
+                    <button class="tool-btn" id="btn-measure" title="Medir" onclick="toggleMeasurePanel()">📏</button>
+                    <button class="tool-btn" id="btn-locate" title="Mi Ubicación" onclick="locateUser()">📌</button>
+                    <div class="tool-sep"></div>
+                    <button class="tool-btn" id="btn-home" title="Vista Inicial" onclick="goHome()">🏠</button>
+                    <button class="tool-btn" id="btn-fullscreen" title="Pantalla Completa"
+                        onclick="toggleFullscreen()">⛶</button>
+                    <div class="tool-sep"></div>
+                    <button class="tool-btn" id="btn-screenshot" title="Captura" onclick="takeScreenshot()">📷</button>
+                </div>
+            </div>
+
+            <!-- MAP VIEW -->
+            <div id="viewDiv"></div>
+
+            <!-- BASEMAP PANEL -->
+            <div id="basemap-panel">
+                <h4>🗺️ Mapas Base</h4>
+                <div class="basemap-grid" id="basemap-grid"></div>
+            </div>
+
+            <!-- MEASURE PANEL -->
+            <div id="measure-panel">
+                <h4>📏 Herramientas de Medición</h4>
+                <div class="measure-btns">
+                    <button class="btn btn-secondary btn-sm" id="measure-distance-btn"
+                        onclick="startMeasure('distance')">📐 Distancia</button>
+                    <button class="btn btn-secondary btn-sm" id="measure-area-btn" onclick="startMeasure('area')">⬜
+                        Área</button>
+                    <button class="btn btn-secondary btn-sm" onclick="clearMeasure()">🗑️ Limpiar</button>
+                </div>
+                <div class="measure-result" id="measure-result">Haz clic en el mapa</div>
+            </div>
+
+            <!-- STATUS BAR -->
+            <div id="status-bar">
+                <div class="status-item">
+                    <span class="status-icon">📍</span>
+                    <span id="status-coords">—</span>
+                </div>
+                <div class="status-divider"></div>
+                <div class="status-item">
+                    <span class="status-icon">🔍</span>
+                    <span>Zoom: </span>
+                    <span id="status-zoom">—</span>
+                </div>
+                <div class="status-divider"></div>
+                <div class="status-item">
+                    <span class="status-icon">📐</span>
+                    <span>Escala: 1:</span>
+                    <span id="status-scale">—</span>
+                </div>
+                <div class="status-divider"></div>
+                <div class="status-item">
+                    <span class="status-icon">⏳</span>
+                    <span id="status-loading">Listo</span>
+                </div>
+            </div>
+
+            <!-- LOADING -->
+            <div id="loading-indicator">
+                <div class="loader-spinner"></div>
+                <div class="loader-text" id="loading-text">Cargando mapa...</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- CONTEXT MENU -->
+    <div id="context-menu">
+        <div class="ctx-header">Coordenadas</div>
+        <div class="ctx-item" id="ctx-coords" onclick="copyCoords()">
+            <span class="ctx-icon">📋</span>
+            <span id="ctx-coords-text">-2.1894, -79.8891</span>
+        </div>
+        <div class="ctx-divider"></div>
+        <div class="ctx-item" onclick="ctxCopyLatLon()">
+            <span class="ctx-icon">📍</span>
+            <span>Copiar Lat, Lon</span>
+            <span class="ctx-shortcut">Ctrl+C</span>
+        </div>
+        <div class="ctx-item" onclick="ctxCopyDMS()">
+            <span class="ctx-icon">🧭</span>
+            <span>Copiar en DMS</span>
+        </div>
+        <div class="ctx-divider"></div>
+        <div class="ctx-item" onclick="ctxZoomHere()">
+            <span class="ctx-icon">🔍</span>
+            <span>Zoom aquí</span>
+        </div>
+        <div class="ctx-item" onclick="ctxDropPin()">
+            <span class="ctx-icon">📌</span>
+            <span>Colocar marcador</span>
+        </div>
+        <div class="ctx-item" onclick="ctxMeasureFrom()">
+            <span class="ctx-icon">📏</span>
+            <span>Medir desde aquí</span>
+        </div>
+        <div class="ctx-divider"></div>
+        <div class="ctx-item" onclick="ctxGoogleMaps()">
+            <span class="ctx-icon">🌐</span>
+            <span>Abrir en Google Maps</span>
+        </div>
+    </div>
+
+    <!-- TOAST CONTAINER -->
+    <div id="toast-container"></div>
+
+    <script src="https://js.arcgis.com/4.29/"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
