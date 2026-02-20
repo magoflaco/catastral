@@ -21,10 +21,22 @@ def get_sector(codigo_cat):
     """Extract sector number from Codigo_Cat (e.g., '91-3449-3-0-0-0' -> '91')"""
     if not codigo_cat or not isinstance(codigo_cat, str):
         return "sin_sector"
+    
     parts = codigo_cat.strip().split("-")
+    sector_candidate = "sin_sector"
+    
     if parts and parts[0]:
-        return parts[0]
-    return "sin_sector"
+        sector_candidate = parts[0]
+        
+    # Sanitize sector ID to be filename safe
+    # Allow only alphanumeric and underscores/hyphens
+    import re
+    safe_sector = re.sub(r'[^a-zA-Z0-9_-]', '', sector_candidate)
+    
+    if not safe_sector:
+        return "sin_sector"
+        
+    return safe_sector
 
 def process():
     print(f"=== Catastro GYE Data Processor ===")
