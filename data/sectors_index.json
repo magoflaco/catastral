@@ -3,7 +3,9 @@
   "totalSectors": 108,
   "sectors": {
     "1": {
-      "file": "sector_1.geojson",
+      "files": [
+        "sector_1.geojson"
+      ],
       "count": 4975,
       "size": 2130629,
       "bounds": [
@@ -36,7 +38,9 @@
       ]
     },
     "10": {
-      "file": "sector_10.geojson",
+      "files": [
+        "sector_10.geojson"
+      ],
       "count": 2383,
       "size": 868321,
       "bounds": [
@@ -69,7 +73,9 @@
       ]
     },
     "11": {
-      "file": "sector_11.geojson",
+      "files": [
+        "sector_11.geojson"
+      ],
       "count": 1843,
       "size": 721158,
       "bounds": [
@@ -102,7 +108,9 @@
       ]
     },
     "12": {
-      "file": "sector_12.geojson",
+      "files": [
+        "sector_12.geojson"
+      ],
       "count": 3201,
       "size": 1598858,
       "bounds": [
@@ -135,7 +143,9 @@
       ]
     },
     "13": {
-      "file": "sector_13.geojson",
+      "files": [
+        "sector_13.geojson"
+      ],
       "count": 2794,
       "size": 1362269,
       "bounds": [
@@ -168,7 +178,9 @@
       ]
     },
     "14": {
-      "file": "sector_14.geojson",
+      "files": [
+        "sector_14.geojson"
+      ],
       "count": 7310,
       "size": 3654167,
       "bounds": [
@@ -201,7 +213,9 @@
       ]
     },
     "15": {
-      "file": "sector_15.geojson",
+      "files": [
+        "sector_15.geojson"
+      ],
       "count": 3939,
       "size": 1987982,
       "bounds": [
@@ -234,7 +248,9 @@
       ]
     },
     "16": {
-      "file": "sector_16.geojson",
+      "files": [
+        "sector_16.geojson"
+      ],
       "count": 727,
       "size": 360693,
       "bounds": [
@@ -267,7 +283,9 @@
       ]
     },
     "17": {
-      "file": "sector_17.geojson",
+      "files": [
+        "sector_17.geojson"
+      ],
       "count": 612,
       "size": 307583,
       "bounds": [
@@ -300,7 +318,9 @@
       ]
     },
     "18": {
-      "file": "sector_18.geojson",
+      "files": [
+        "sector_18.geojson"
+      ],
       "count": 177,
       "size": 88466,
       "bounds": [
@@ -333,7 +353,9 @@
       ]
     },
     "19": {
-      "file": "sector_19.geojson",
+      "files": [
+        "sector_19.geojson"
+      ],
       "count": 707,
       "size": 349921,
       "bounds": [
@@ -366,7 +388,9 @@
       ]
     },
     "2": {
-      "file": "sector_2.geojson",
+      "files": [
+        "sector_2.geojson"
+      ],
       "count": 2132,
       "size": 840980,
       "bounds": [
@@ -399,7 +423,9 @@
       ]
     },
     "20": {
-      "file": "sector_20.geojson",
+      "files": [
+        "sector_20.geojson"
+      ],
       "count": 390,
       "size": 191228,
       "bounds": [
@@ -432,7 +458,9 @@
       ]
     },
     "200": {
-      "file": "sector_200.geojson",
+      "files": [
+        "sector_200.geojson"
+      ],
       "count": 9718,
       "size": 4448540,
       "bounds": [
@@ -465,7 +493,9 @@
       ]
     },
     "21": {
-      "file": "sector_21.geojson",
+      "files": [
+        "sector_21.geojson"
+      ],
       "count": 748,
       "size": 315432,
       "bounds": [
@@ -498,7 +528,9 @@
       ]
     },
     "22": {
-      "file": "sector_22.geojson",
+      "files": [
+        "sector_22.geojson"
+      ],
       "count": 736,
       "size": 348552,
       "bounds": [
@@ -531,7 +563,9 @@
       ]
     },
     "23": {
-      "file": "sector_23.geojson",
+      "files": [
+        "sector_23.geojson"
+      ],
       "count": 651,
       "size": 334709,
       "bounds": [
@@ -564,7 +598,9 @@
       ]
     },
     "24": {
-      "file": "sector_24.geojson",
+      "files": [
+        "sector_24.geojson"
+      ],
       "count": 972,
       "size": 480135,
       "bounds": [
@@ -597,7 +633,9 @@
       ]
     },
     "25": {
-      "file": "sector_25.geojson",
+      "files": [
+        "sector_25.geojson"
+      ],
       "count": 624,
       "size": 278675,
       "bounds": [
@@ -630,7 +668,9 @@
       ]
     },
     "26": {
-      "file": "sector_26.geojson",
+      "files": [
+        "sector_26.geojson"
+      ],
       "count": 2136,
       "size": 842360,
       "bounds": [
@@ -663,7 +703,9 @@
       ]
     },
     "27": {
-      "file": "sector_27.geojson",
+      "files": [
+        "sector_27.geojson"
+      ],
       "count": 1612,
       "size": 748490,
       "bounds": [
@@ -696,7 +738,9 @@
       ]
     },
     "28": {
-      "file": "sector_28.geojson",
+      "files": [
+        "sector_28.geojson"
+      ],
       "count": 4533,
       "size": 1341537,
       "bounds": [
@@ -729,7 +773,9 @@
       ]
     },
     "29": {
-      "file": "sector_29.geojson",
+      "files": [
+        "sector_29.geojson"
+      ],
       "count": 2656,
       "size": 1202128,
       "bounds": [
@@ -762,7 +808,9 @@
       ]
     },
     "3": {
-      "file": "sector_3.geojson",
+      "files": [
+        "sector_3.geojson"
+      ],
       "count": 8177,
       "size": 2607005,
       "bounds": [
@@ -795,7 +843,9 @@
       ]
     },
     "30": {
-      "file": "sector_30.geojson",
+      "files": [
+        "sector_30.geojson"
+      ],
       "count": 230,
       "size": 108587,
       "bounds": [
@@ -828,7 +878,9 @@
       ]
     },
     "300": {
-      "file": "sector_300.geojson",
+      "files": [
+        "sector_300.geojson"
+      ],
       "count": 703,
       "size": 274884,
       "bounds": [
@@ -861,7 +913,9 @@
       ]
     },
     "3073": {
-      "file": "sector_3073.geojson",
+      "files": [
+        "sector_3073.geojson"
+      ],
       "count": 1,
       "size": 982,
       "bounds": [
@@ -873,7 +927,9 @@
       "topUsos": []
     },
     "31": {
-      "file": "sector_31.geojson",
+      "files": [
+        "sector_31.geojson"
+      ],
       "count": 435,
       "size": 205321,
       "bounds": [
@@ -906,7 +962,9 @@
       ]
     },
     "32": {
-      "file": "sector_32.geojson",
+      "files": [
+        "sector_32.geojson"
+      ],
       "count": 1092,
       "size": 460631,
       "bounds": [
@@ -939,7 +997,9 @@
       ]
     },
     "33": {
-      "file": "sector_33.geojson",
+      "files": [
+        "sector_33.geojson"
+      ],
       "count": 13224,
       "size": 4705510,
       "bounds": [
@@ -972,7 +1032,9 @@
       ]
     },
     "34": {
-      "file": "sector_34.geojson",
+      "files": [
+        "sector_34.geojson"
+      ],
       "count": 1210,
       "size": 510464,
       "bounds": [
@@ -1005,7 +1067,9 @@
       ]
     },
     "35": {
-      "file": "sector_35.geojson",
+      "files": [
+        "sector_35.geojson"
+      ],
       "count": 4699,
       "size": 1907512,
       "bounds": [
@@ -1038,7 +1102,9 @@
       ]
     },
     "35151": {
-      "file": "sector_35151.geojson",
+      "files": [
+        "sector_35151.geojson"
+      ],
       "count": 1,
       "size": 447,
       "bounds": [
@@ -1050,7 +1116,9 @@
       "topUsos": []
     },
     "36": {
-      "file": "sector_36.geojson",
+      "files": [
+        "sector_36.geojson"
+      ],
       "count": 780,
       "size": 359222,
       "bounds": [
@@ -1083,7 +1151,9 @@
       ]
     },
     "37": {
-      "file": "sector_37.geojson",
+      "files": [
+        "sector_37.geojson"
+      ],
       "count": 3004,
       "size": 1118970,
       "bounds": [
@@ -1116,7 +1186,9 @@
       ]
     },
     "38": {
-      "file": "sector_38.geojson",
+      "files": [
+        "sector_38.geojson"
+      ],
       "count": 632,
       "size": 323792,
       "bounds": [
@@ -1149,7 +1221,9 @@
       ]
     },
     "39": {
-      "file": "sector_39.geojson",
+      "files": [
+        "sector_39.geojson"
+      ],
       "count": 936,
       "size": 382999,
       "bounds": [
@@ -1182,7 +1256,9 @@
       ]
     },
     "4": {
-      "file": "sector_4.geojson",
+      "files": [
+        "sector_4.geojson"
+      ],
       "count": 4894,
       "size": 1624386,
       "bounds": [
@@ -1215,7 +1291,9 @@
       ]
     },
     "40": {
-      "file": "sector_40.geojson",
+      "files": [
+        "sector_40.geojson"
+      ],
       "count": 1207,
       "size": 560963,
       "bounds": [
@@ -1248,7 +1326,9 @@
       ]
     },
     "400": {
-      "file": "sector_400.geojson",
+      "files": [
+        "sector_400.geojson"
+      ],
       "count": 818,
       "size": 350768,
       "bounds": [
@@ -1281,7 +1361,9 @@
       ]
     },
     "41": {
-      "file": "sector_41.geojson",
+      "files": [
+        "sector_41.geojson"
+      ],
       "count": 822,
       "size": 426615,
       "bounds": [
@@ -1314,9 +1396,13 @@
       ]
     },
     "42": {
-      "file": "sector_42.geojson",
+      "files": [
+        "sector_42_part1.geojson",
+        "sector_42_part2.geojson",
+        "sector_42_part3.geojson"
+      ],
       "count": 44294,
-      "size": 22128971,
+      "size": 22129057,
       "bounds": [
         -79.948578,
         -2.235612,
@@ -1347,7 +1433,9 @@
       ]
     },
     "43": {
-      "file": "sector_43.geojson",
+      "files": [
+        "sector_43.geojson"
+      ],
       "count": 4799,
       "size": 2408715,
       "bounds": [
@@ -1380,7 +1468,9 @@
       ]
     },
     "44": {
-      "file": "sector_44.geojson",
+      "files": [
+        "sector_44.geojson"
+      ],
       "count": 2475,
       "size": 1516448,
       "bounds": [
@@ -1413,7 +1503,9 @@
       ]
     },
     "45": {
-      "file": "sector_45.geojson",
+      "files": [
+        "sector_45.geojson"
+      ],
       "count": 14669,
       "size": 6499154,
       "bounds": [
@@ -1446,7 +1538,9 @@
       ]
     },
     "46": {
-      "file": "sector_46.geojson",
+      "files": [
+        "sector_46.geojson"
+      ],
       "count": 224,
       "size": 114055,
       "bounds": [
@@ -1479,7 +1573,9 @@
       ]
     },
     "47": {
-      "file": "sector_47.geojson",
+      "files": [
+        "sector_47.geojson"
+      ],
       "count": 29,
       "size": 14567,
       "bounds": [
@@ -1504,9 +1600,15 @@
       ]
     },
     "48": {
-      "file": "sector_48.geojson",
+      "files": [
+        "sector_48_part1.geojson",
+        "sector_48_part2.geojson",
+        "sector_48_part3.geojson",
+        "sector_48_part4.geojson",
+        "sector_48_part5.geojson"
+      ],
       "count": 63742,
-      "size": 29670900,
+      "size": 29671072,
       "bounds": [
         -80.30602,
         -2.715016,
@@ -1537,7 +1639,9 @@
       ]
     },
     "49": {
-      "file": "sector_49.geojson",
+      "files": [
+        "sector_49.geojson"
+      ],
       "count": 3852,
       "size": 2082205,
       "bounds": [
@@ -1570,7 +1674,9 @@
       ]
     },
     "5": {
-      "file": "sector_5.geojson",
+      "files": [
+        "sector_5.geojson"
+      ],
       "count": 1290,
       "size": 540117,
       "bounds": [
@@ -1603,7 +1709,9 @@
       ]
     },
     "50": {
-      "file": "sector_50.geojson",
+      "files": [
+        "sector_50.geojson"
+      ],
       "count": 1953,
       "size": 912830,
       "bounds": [
@@ -1636,7 +1744,9 @@
       ]
     },
     "500": {
-      "file": "sector_500.geojson",
+      "files": [
+        "sector_500.geojson"
+      ],
       "count": 906,
       "size": 436380,
       "bounds": [
@@ -1669,7 +1779,9 @@
       ]
     },
     "51": {
-      "file": "sector_51.geojson",
+      "files": [
+        "sector_51.geojson"
+      ],
       "count": 2876,
       "size": 1355222,
       "bounds": [
@@ -1702,7 +1814,9 @@
       ]
     },
     "52": {
-      "file": "sector_52.geojson",
+      "files": [
+        "sector_52.geojson"
+      ],
       "count": 2759,
       "size": 1056938,
       "bounds": [
@@ -1735,7 +1849,9 @@
       ]
     },
     "53": {
-      "file": "sector_53.geojson",
+      "files": [
+        "sector_53.geojson"
+      ],
       "count": 235,
       "size": 140641,
       "bounds": [
@@ -1768,7 +1884,9 @@
       ]
     },
     "54": {
-      "file": "sector_54.geojson",
+      "files": [
+        "sector_54.geojson"
+      ],
       "count": 427,
       "size": 209723,
       "bounds": [
@@ -1801,7 +1919,9 @@
       ]
     },
     "55": {
-      "file": "sector_55.geojson",
+      "files": [
+        "sector_55.geojson"
+      ],
       "count": 146,
       "size": 72269,
       "bounds": [
@@ -1834,7 +1954,9 @@
       ]
     },
     "559": {
-      "file": "sector_559.geojson",
+      "files": [
+        "sector_559.geojson"
+      ],
       "count": 1,
       "size": 501,
       "bounds": [
@@ -1846,7 +1968,9 @@
       "topUsos": []
     },
     "56": {
-      "file": "sector_56.geojson",
+      "files": [
+        "sector_56.geojson"
+      ],
       "count": 6675,
       "size": 3206869,
       "bounds": [
@@ -1879,9 +2003,12 @@
       ]
     },
     "57": {
-      "file": "sector_57.geojson",
+      "files": [
+        "sector_57_part1.geojson",
+        "sector_57_part2.geojson"
+      ],
       "count": 28085,
-      "size": 12613822,
+      "size": 12613865,
       "bounds": [
         -79.938232,
         -2.109189,
@@ -1912,9 +2039,15 @@
       ]
     },
     "58": {
-      "file": "sector_58.geojson",
+      "files": [
+        "sector_58_part1.geojson",
+        "sector_58_part2.geojson",
+        "sector_58_part3.geojson",
+        "sector_58_part4.geojson",
+        "sector_58_part5.geojson"
+      ],
       "count": 68613,
-      "size": 31595897,
+      "size": 31596069,
       "bounds": [
         -80.022777,
         -2.240297,
@@ -1945,9 +2078,12 @@
       ]
     },
     "59": {
-      "file": "sector_59.geojson",
+      "files": [
+        "sector_59_part1.geojson",
+        "sector_59_part2.geojson"
+      ],
       "count": 28194,
-      "size": 13893848,
+      "size": 13893891,
       "bounds": [
         -79.973583,
         -2.104599,
@@ -1978,7 +2114,9 @@
       ]
     },
     "6": {
-      "file": "sector_6.geojson",
+      "files": [
+        "sector_6.geojson"
+      ],
       "count": 5645,
       "size": 1944387,
       "bounds": [
@@ -2011,9 +2149,13 @@
       ]
     },
     "60": {
-      "file": "sector_60.geojson",
+      "files": [
+        "sector_60_part1.geojson",
+        "sector_60_part2.geojson",
+        "sector_60_part3.geojson"
+      ],
       "count": 36276,
-      "size": 17649961,
+      "size": 17650047,
       "bounds": [
         -79.948557,
         -2.240026,
@@ -2044,7 +2186,9 @@
       ]
     },
     "600": {
-      "file": "sector_600.geojson",
+      "files": [
+        "sector_600.geojson"
+      ],
       "count": 2035,
       "size": 860317,
       "bounds": [
@@ -2077,7 +2221,9 @@
       ]
     },
     "61": {
-      "file": "sector_61.geojson",
+      "files": [
+        "sector_61.geojson"
+      ],
       "count": 6431,
       "size": 3023629,
       "bounds": [
@@ -2110,7 +2256,9 @@
       ]
     },
     "62": {
-      "file": "sector_62.geojson",
+      "files": [
+        "sector_62.geojson"
+      ],
       "count": 771,
       "size": 334509,
       "bounds": [
@@ -2143,7 +2291,9 @@
       ]
     },
     "620": {
-      "file": "sector_620.geojson",
+      "files": [
+        "sector_620.geojson"
+      ],
       "count": 1,
       "size": 503,
       "bounds": [
@@ -2155,7 +2305,9 @@
       "topUsos": []
     },
     "63": {
-      "file": "sector_63.geojson",
+      "files": [
+        "sector_63.geojson"
+      ],
       "count": 160,
       "size": 72002,
       "bounds": [
@@ -2188,7 +2340,9 @@
       ]
     },
     "64": {
-      "file": "sector_64.geojson",
+      "files": [
+        "sector_64.geojson"
+      ],
       "count": 3076,
       "size": 1010527,
       "bounds": [
@@ -2221,7 +2375,9 @@
       ]
     },
     "65": {
-      "file": "sector_65.geojson",
+      "files": [
+        "sector_65.geojson"
+      ],
       "count": 1892,
       "size": 594340,
       "bounds": [
@@ -2254,7 +2410,9 @@
       ]
     },
     "66": {
-      "file": "sector_66.geojson",
+      "files": [
+        "sector_66.geojson"
+      ],
       "count": 6315,
       "size": 2214022,
       "bounds": [
@@ -2287,7 +2445,9 @@
       ]
     },
     "67": {
-      "file": "sector_67.geojson",
+      "files": [
+        "sector_67.geojson"
+      ],
       "count": 412,
       "size": 154187,
       "bounds": [
@@ -2320,7 +2480,9 @@
       ]
     },
     "68": {
-      "file": "sector_68.geojson",
+      "files": [
+        "sector_68.geojson"
+      ],
       "count": 67,
       "size": 42764,
       "bounds": [
@@ -2353,7 +2515,9 @@
       ]
     },
     "69": {
-      "file": "sector_69.geojson",
+      "files": [
+        "sector_69.geojson"
+      ],
       "count": 129,
       "size": 66425,
       "bounds": [
@@ -2386,7 +2550,9 @@
       ]
     },
     "7": {
-      "file": "sector_7.geojson",
+      "files": [
+        "sector_7.geojson"
+      ],
       "count": 1908,
       "size": 781027,
       "bounds": [
@@ -2419,7 +2585,9 @@
       ]
     },
     "70": {
-      "file": "sector_70.geojson",
+      "files": [
+        "sector_70.geojson"
+      ],
       "count": 40,
       "size": 18919,
       "bounds": [
@@ -2452,7 +2620,9 @@
       ]
     },
     "71": {
-      "file": "sector_71.geojson",
+      "files": [
+        "sector_71.geojson"
+      ],
       "count": 130,
       "size": 54855,
       "bounds": [
@@ -2485,7 +2655,9 @@
       ]
     },
     "73": {
-      "file": "sector_73.geojson",
+      "files": [
+        "sector_73.geojson"
+      ],
       "count": 626,
       "size": 308684,
       "bounds": [
@@ -2518,7 +2690,9 @@
       ]
     },
     "74": {
-      "file": "sector_74.geojson",
+      "files": [
+        "sector_74.geojson"
+      ],
       "count": 1065,
       "size": 500449,
       "bounds": [
@@ -2551,7 +2725,9 @@
       ]
     },
     "75": {
-      "file": "sector_75.geojson",
+      "files": [
+        "sector_75.geojson"
+      ],
       "count": 157,
       "size": 79601,
       "bounds": [
@@ -2584,7 +2760,9 @@
       ]
     },
     "76": {
-      "file": "sector_76.geojson",
+      "files": [
+        "sector_76.geojson"
+      ],
       "count": 7242,
       "size": 2978328,
       "bounds": [
@@ -2617,7 +2795,9 @@
       ]
     },
     "77": {
-      "file": "sector_77.geojson",
+      "files": [
+        "sector_77.geojson"
+      ],
       "count": 87,
       "size": 37887,
       "bounds": [
@@ -2650,7 +2830,9 @@
       ]
     },
     "78": {
-      "file": "sector_78.geojson",
+      "files": [
+        "sector_78.geojson"
+      ],
       "count": 10843,
       "size": 3515569,
       "bounds": [
@@ -2683,7 +2865,9 @@
       ]
     },
     "79": {
-      "file": "sector_79.geojson",
+      "files": [
+        "sector_79.geojson"
+      ],
       "count": 347,
       "size": 165808,
       "bounds": [
@@ -2716,7 +2900,9 @@
       ]
     },
     "8": {
-      "file": "sector_8.geojson",
+      "files": [
+        "sector_8.geojson"
+      ],
       "count": 7366,
       "size": 3389564,
       "bounds": [
@@ -2749,7 +2935,9 @@
       ]
     },
     "80": {
-      "file": "sector_80.geojson",
+      "files": [
+        "sector_80.geojson"
+      ],
       "count": 917,
       "size": 440415,
       "bounds": [
@@ -2782,7 +2970,9 @@
       ]
     },
     "81": {
-      "file": "sector_81.geojson",
+      "files": [
+        "sector_81.geojson"
+      ],
       "count": 253,
       "size": 121786,
       "bounds": [
@@ -2815,7 +3005,9 @@
       ]
     },
     "82": {
-      "file": "sector_82.geojson",
+      "files": [
+        "sector_82.geojson"
+      ],
       "count": 999,
       "size": 480226,
       "bounds": [
@@ -2848,7 +3040,9 @@
       ]
     },
     "84": {
-      "file": "sector_84.geojson",
+      "files": [
+        "sector_84.geojson"
+      ],
       "count": 1384,
       "size": 655969,
       "bounds": [
@@ -2881,7 +3075,9 @@
       ]
     },
     "85": {
-      "file": "sector_85.geojson",
+      "files": [
+        "sector_85.geojson"
+      ],
       "count": 530,
       "size": 248268,
       "bounds": [
@@ -2914,9 +3110,12 @@
       ]
     },
     "86": {
-      "file": "sector_86.geojson",
+      "files": [
+        "sector_86_part1.geojson",
+        "sector_86_part2.geojson"
+      ],
       "count": 19324,
-      "size": 9368946,
+      "size": 9368989,
       "bounds": [
         -79.938195,
         -2.278323,
@@ -2947,7 +3146,9 @@
       ]
     },
     "87": {
-      "file": "sector_87.geojson",
+      "files": [
+        "sector_87.geojson"
+      ],
       "count": 176,
       "size": 89741,
       "bounds": [
@@ -2980,7 +3181,9 @@
       ]
     },
     "88": {
-      "file": "sector_88.geojson",
+      "files": [
+        "sector_88.geojson"
+      ],
       "count": 2652,
       "size": 958137,
       "bounds": [
@@ -3013,7 +3216,9 @@
       ]
     },
     "89": {
-      "file": "sector_89.geojson",
+      "files": [
+        "sector_89.geojson"
+      ],
       "count": 222,
       "size": 112897,
       "bounds": [
@@ -3046,7 +3251,9 @@
       ]
     },
     "9": {
-      "file": "sector_9.geojson",
+      "files": [
+        "sector_9.geojson"
+      ],
       "count": 1948,
       "size": 859575,
       "bounds": [
@@ -3079,9 +3286,13 @@
       ]
     },
     "90": {
-      "file": "sector_90.geojson",
+      "files": [
+        "sector_90_part1.geojson",
+        "sector_90_part2.geojson",
+        "sector_90_part3.geojson"
+      ],
       "count": 44533,
-      "size": 20382411,
+      "size": 20382497,
       "bounds": [
         -80.003535,
         -2.190062,
@@ -3112,9 +3323,15 @@
       ]
     },
     "91": {
-      "file": "sector_91.geojson",
+      "files": [
+        "sector_91_part1.geojson",
+        "sector_91_part2.geojson",
+        "sector_91_part3.geojson",
+        "sector_91_part4.geojson",
+        "sector_91_part5.geojson"
+      ],
       "count": 63169,
-      "size": 30743874,
+      "size": 30744046,
       "bounds": [
         -79.914902,
         -2.286445,
@@ -3145,7 +3362,9 @@
       ]
     },
     "92": {
-      "file": "sector_92.geojson",
+      "files": [
+        "sector_92.geojson"
+      ],
       "count": 512,
       "size": 235205,
       "bounds": [
@@ -3178,7 +3397,9 @@
       ]
     },
     "93": {
-      "file": "sector_93.geojson",
+      "files": [
+        "sector_93.geojson"
+      ],
       "count": 3170,
       "size": 1420245,
       "bounds": [
@@ -3211,7 +3432,9 @@
       ]
     },
     "94": {
-      "file": "sector_94.geojson",
+      "files": [
+        "sector_94.geojson"
+      ],
       "count": 596,
       "size": 239971,
       "bounds": [
@@ -3244,7 +3467,9 @@
       ]
     },
     "95": {
-      "file": "sector_95.geojson",
+      "files": [
+        "sector_95.geojson"
+      ],
       "count": 7878,
       "size": 4080272,
       "bounds": [
@@ -3277,9 +3502,13 @@
       ]
     },
     "96": {
-      "file": "sector_96.geojson",
+      "files": [
+        "sector_96_part1.geojson",
+        "sector_96_part2.geojson",
+        "sector_96_part3.geojson"
+      ],
       "count": 34669,
-      "size": 16480296,
+      "size": 16480382,
       "bounds": [
         -80.214531,
         -2.395645,
@@ -3310,9 +3539,14 @@
       ]
     },
     "97": {
-      "file": "sector_97.geojson",
+      "files": [
+        "sector_97_part1.geojson",
+        "sector_97_part2.geojson",
+        "sector_97_part3.geojson",
+        "sector_97_part4.geojson"
+      ],
       "count": 45929,
-      "size": 22226727,
+      "size": 22226856,
       "bounds": [
         -80.018252,
         -2.234,
@@ -3343,7 +3577,9 @@
       ]
     },
     "98": {
-      "file": "sector_98.geojson",
+      "files": [
+        "sector_98.geojson"
+      ],
       "count": 1212,
       "size": 457138,
       "bounds": [
@@ -3376,7 +3612,9 @@
       ]
     },
     "99": {
-      "file": "sector_99.geojson",
+      "files": [
+        "sector_99.geojson"
+      ],
       "count": 3131,
       "size": 1401140,
       "bounds": [
@@ -3409,7 +3647,9 @@
       ]
     },
     "Area = 115.78 m2": {
-      "file": "sector_Area = 115.78 m2.geojson",
+      "files": [
+        "sector_Area = 115.78 m2.geojson"
+      ],
       "count": 1,
       "size": 449,
       "bounds": [
@@ -3421,7 +3661,9 @@
       "topUsos": []
     },
     "sin_sector": {
-      "file": "sector_sin_sector.geojson",
+      "files": [
+        "sector_sin_sector.geojson"
+      ],
       "count": 343,
       "size": 141727,
       "bounds": [

@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Editor
+.vscode/
+.idea/
+
+# Source Data (Too large for repo, use data/ instead)
+PrediosUrbanos.geojson
+Predios_Urbanos.*
+
+# Node (if added later)
+node_modules/
+npm-debug.log

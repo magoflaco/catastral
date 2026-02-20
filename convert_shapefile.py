@@ -120,20 +120,49 @@ def process():
         "sectors": {}
     }
 
+    print("Writing sector files (chunking > 15k features)...")
+    CHUNK_SIZE = 15000
+
     for sector_id, feats in sorted(sectors.items(), key=lambda x: x[0]):
-        filename = f"sector_{sector_id}.geojson"
-        filepath = os.path.join(OUTPUT_DIR, filename)
-
-        geojson = {
-            "type": "FeatureCollection",
-            "features": feats
-        }
-
-        with open(filepath, "w", encoding="utf-8") as f:
-            json.dump(geojson, f, ensure_ascii=False)
-
-        file_size = os.path.getsize(filepath)
+        feature_count = len(feats)
+        files_list = []
+        total_size = 0
+        
+        # Calculate bounds for the whole sector
+        # (Already populated in sector_bounds during processing loop)
         bounds = sector_bounds.get(sector_id, [0,0,0,0])
+
+        
+        # Split into chunks if needed
+        chunks = [feats[i:i + CHUNK_SIZE] for i in range(0, feature_count, CHUNK_SIZE)]
+        
+        for i, chunk in enumerate(chunks):
+            # Naming convention: sector_ID.geojson OR sector_ID_partX.geojson
+            if len(chunks) == 1:
+                filename = f"sector_{sector_id}.geojson"
+            else:
+                filename = f"sector_{sector_id}_part{i+1}.geojson"
+                
+            filepath = os.path.join(OUTPUT_DIR, filename)
+            
+            geojson = {
+                "type": "FeatureCollection",
+                "features": chunk
+            }
+            
+            with open(filepath, "w", encoding="utf-8") as f:
+                json.dump(geojson, f, ensure_ascii=False)
+            
+            file_size = os.path.getsize(filepath)
+            total_size += file_size
+            files_list.append(filename)
+            
+            size_mb = file_size / 1024 / 1024
+            if len(chunks) > 1:
+                print(f"  Sector {sector_id} [part {i+1}/{len(chunks)}]: {len(chunk):,} features ({size_mb:.1f} MB)")
+
+        if len(chunks) == 1:
+             print(f"  Sector {sector_id}: {feature_count:,} features ({total_size/1024/1024:.1f} MB)")
 
         top_usos = sorted(
             sector_usos.get(sector_id, {}).items(),
@@ -141,15 +170,12 @@ def process():
         )[:5]
 
         index["sectors"][sector_id] = {
-            "file": filename,
-            "count": len(feats),
-            "size": file_size,
+            "files": files_list,  # Changed from single file
+            "count": feature_count,
+            "size": total_size,
             "bounds": bounds,
             "topUsos": [{"uso": u, "count": c} for u, c in top_usos]
         }
-
-        size_mb = file_size / 1024 / 1024
-        print(f"  Sector {sector_id}: {len(feats):,} features ({size_mb:.1f} MB)")
 
     index_path = os.path.join(OUTPUT_DIR, "sectors_index.json")
     with open(index_path, "w", encoding="utf-8") as f:

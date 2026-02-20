@@ -171,7 +171,7 @@ require([
         if (measureMode) return;
 
         const resp = await view.hitTest(evt, {
-            include: Object.values(allLayers)
+            include: Object.values(allLayers).flat()
         });
 
         if (resp.results.length > 0) {
@@ -328,41 +328,65 @@ async function loadSector(sectorId) {
     try {
         setLoadingStatus(`Cargando sector ${sectorId}...`);
 
-        const resp = await fetch(CONFIG.dataPath + info.file);
-        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-        const geojsonData = await resp.json();
-
+        // Handle multiple files per sector (chunking support)
+        const fileList = info.files || [info.file]; // Backward compat if needed
         const color = getSectorColor(sectorId);
 
-        const blob = new Blob([JSON.stringify(geojsonData)], { type: "application/json" });
-        const url = URL.createObjectURL(blob);
+        const loadPromises = fileList.map(async (filename, index) => {
+            const resp = await fetch(CONFIG.dataPath + filename);
+            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+            const geojsonData = await resp.json();
 
-        const layer = new window._esri.GeoJSONLayer({
-            url: url,
-            title: `Sector ${sectorId}`,
-            outFields: ["*"],
-            renderer: {
-                type: "simple",
-                symbol: {
-                    type: "simple-fill",
-                    color: color,
-                    outline: { color: [255, 255, 255, 60], width: 0.5 }
-                }
-            },
-            popupEnabled: false,
-            labelingInfo: []
+            const blob = new Blob([JSON.stringify(geojsonData)], { type: "application/json" });
+            const url = URL.createObjectURL(blob);
+
+            const layerTitle = fileList.length > 1 ? `Sector ${sectorId} (Parte ${index + 1})` : `Sector ${sectorId}`;
+
+            const layer = new window._esri.GeoJSONLayer({
+                url: url,
+                title: layerTitle,
+                outFields: ["*"],
+                renderer: {
+                    type: "simple",
+                    symbol: {
+                        type: "simple-fill",
+                        color: color,
+                        outline: { color: [255, 255, 255, 60], width: 0.5 }
+                    }
+                },
+                popupEnabled: false,
+                labelingInfo: [] // No labels for performance
+            });
+
+            return layer;
         });
 
-        view.map.add(layer, 0);
-        allLayers[sectorId] = layer;
-        loadedSectors[sectorId] = "loaded";
+        const layers = await Promise.all(loadPromises);
 
-        const loadedCount = Object.values(loadedSectors).filter(s => s === "loaded").length;
-        document.getElementById("stat-loaded").textContent = loadedCount;
-        document.getElementById("stat-visible").textContent = loadedCount; // All loaded are eventually visible
+        // Add layers
+        layers.forEach(layer => {
+            view.map.add(layer, 0);
+            // Store reference - if multiple layers, maybe store array?
+            // Search function expects single layer per sectorId to query.
+            // We need to update search to handle array of layers too?
+            // Simplest hack: Store first layer in allLayers[sectorId], 
+            // but search needs to search ALL parts.
 
-        const sectorItem = document.querySelector(`.sector-item[data-sector="${sectorId}"]`);
-        if (sectorItem) sectorItem.classList.add("active");
+            // Better: Store array in allLayers entry
+            if (!allLayers[sectorId]) allLayers[sectorId] = [];
+            allLayers[sectorId].push(layer);
+        });
+
+        // allLayers structure change: Now implies array?
+        // Let's check search functions. They iterate Object.entries(allLayers).
+        // If I change allLayers[sectorId] to be an array, I break search.
+
+        // Alternative: Store each layer with a unique key in allLayers?
+        // e.g. "91_0", "91_1".
+        // But search iterates keys.
+
+        // Let's refactor search to support simple iteration OR refactor allLayers.
+        // Let's change allLayers storage strategy.
 
     } catch (err) {
         console.error(`Error loading sector ${sectorId}:`, err);
@@ -469,22 +493,27 @@ function searchByCode() {
     if (!code) return showToast("Ingresa un código catastral", "warning");
 
     let found = false;
-    for (const [sectorId, layer] of Object.entries(allLayers)) {
-        if (!layer.loaded) continue;
+    for (const [sectorId, layers] of Object.entries(allLayers)) {
+        // Handle array or single layer (backward compat if needed)
+        const layerList = Array.isArray(layers) ? layers : [layers];
 
-        layer.queryFeatures({
-            where: `Codigo_Cat = '${code}'`,
-            outFields: ["*"],
-            returnGeometry: true
-        }).then(result => {
-            if (result.features.length > 0) {
-                found = true;
-                const f = result.features[0];
-                view.goTo({ target: f.geometry, zoom: 19 }, { duration: 800 });
-                selectFeature(f);
-                showToast(`Predio encontrado: ${code}`, "success");
-            }
-        });
+        for (const layer of layerList) {
+            if (!layer.loaded) continue;
+
+            layer.queryFeatures({
+                where: `Codigo_Cat = '${code}'`,
+                outFields: ["*"],
+                returnGeometry: true
+            }).then(result => {
+                if (result.features.length > 0) {
+                    found = true;
+                    const f = result.features[0];
+                    view.goTo({ target: f.geometry, zoom: 19 }, { duration: 800 });
+                    selectFeature(f);
+                    showToast(`Predio encontrado: ${code}`, "success");
+                }
+            });
+        }
     }
 
     if (!found) {
@@ -499,23 +528,27 @@ function searchByAddress() {
     const upperAddr = addr.toUpperCase();
     let foundAny = false;
 
-    for (const [sectorId, layer] of Object.entries(allLayers)) {
-        if (!layer.loaded) continue;
+    for (const [sectorId, layers] of Object.entries(allLayers)) {
+        const layerList = Array.isArray(layers) ? layers : [layers];
 
-        layer.queryFeatures({
-            where: `Calle LIKE '%${upperAddr}%'`,
-            outFields: ["*"],
-            returnGeometry: true,
-            num: 1
-        }).then(result => {
-            if (result.features.length > 0 && !foundAny) {
-                foundAny = true;
-                const f = result.features[0];
-                view.goTo({ target: f.geometry, zoom: 18 }, { duration: 800 });
-                selectFeature(f);
-                showToast(`Encontrado en: ${f.attributes.Calle}`, "success");
-            }
-        });
+        for (const layer of layerList) {
+            if (!layer.loaded) continue;
+
+            layer.queryFeatures({
+                where: `Calle LIKE '%${upperAddr}%'`,
+                outFields: ["*"],
+                returnGeometry: true,
+                num: 1
+            }).then(result => {
+                if (result.features.length > 0 && !foundAny) {
+                    foundAny = true;
+                    const f = result.features[0];
+                    view.goTo({ target: f.geometry, zoom: 18 }, { duration: 800 });
+                    selectFeature(f);
+                    showToast(`Encontrado en: ${f.attributes.Calle}`, "success");
+                }
+            });
+        }
     }
 }
 
