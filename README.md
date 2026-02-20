@@ -2,6 +2,8 @@
 
 Un visor de mapas catastrales interactivo y moderno para la ciudad de Guayaquil, desarrollado con **ArcGIS Maps SDK for JavaScript**.
 
+Puedes visualizarlo [aquí](https://catastral.pages.dev/)
+
 Este proyecto permite visualizar más de **700,000 predios urbanos** de manera eficiente mediante una estrategia de carga progresiva y fragmentación de datos.
 
 ![ArcGIS](https://img.shields.io/badge/ArcGIS-Maps%20SDK%204.29-blue)
